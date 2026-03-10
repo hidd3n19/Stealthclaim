@@ -1,0 +1,47 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+target/
+.snfoundry_cache/
+snfoundry_trace/
+profile/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# Keep only README markdown files public
+*.md
+!README.md
+!**/README.md
+
+# Root scripts and local account exports
+/scripts/*.json
+
+# Frontend local artifacts and generated data
+/stealthclaim_frontend/.env.local
+/stealthclaim_frontend/*.log
+/stealthclaim_frontend/generated_proofs.json
+/stealthclaim_frontend/scripts/*.json
+/stealthclaim_frontend/data/*.json
+
+# Duplicate local files
+/stealthclaim_frontend/package-lock 2.json
+/stealthclaim_frontend/next.config 2.mjs
+
+# Secrets and local key material
+*.pem
+*.key
+*.keystore
